@@ -14,7 +14,7 @@ const navbar = () => {
            <Link className='cursor-pointer' href="/generate"><li>generate</li></Link>
            <li className='flex gap-4'>
             <Link  href="/generate"><button className='bg-purple-500 shadow rounded-lg p-3 py-1.5 font-bold cursor-pointer'>Try Now</button></Link>
-            <Link className='cursor-pointer' href="/"><button className='bg-purple-500 shadow rounded-lg p-3 py-1.5 font-bold cursor-pointer'>Github</button></Link>
+            <Link className='cursor-pointer' href="/github"><button className='bg-purple-500 shadow rounded-lg p-3 py-1.5 font-bold cursor-pointer'>Github</button></Link>
            </li>
         </ul>
     </nav>
